@@ -1,0 +1,8 @@
+{
+  "name": "支付宝碰一下设备异常跟进可视化面板",
+  "description": "实时监控支付宝碰一下设备异常状态，精细化跟进退款及资产录入的可视化大屏。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
